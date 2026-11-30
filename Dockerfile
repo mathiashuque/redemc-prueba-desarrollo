@@ -2,7 +2,7 @@
 
 # Versiones fijas: Dependabot propone las actualizaciones (.github/dependabot.yml).
 # Dependencias de producción (sin herramientas de desarrollo).
-FROM composer:2.11.2 AS vendor
+FROM composer:2.11.3 AS vendor
 WORKDIR /app
 COPY composer.json composer.lock ./
 # pdo_mysql se instala en la imagen final; la imagen de Composer no lo trae.
